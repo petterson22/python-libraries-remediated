@@ -1,0 +1,24 @@
+{
+	"folders": [
+		{
+			"path": "../../../minibva-1"
+		},
+		{
+			"path": "../.."
+		},
+		{
+			"name": "cp-mono",
+			"path": "../../grantAccess/cp-mono"
+		},
+		{
+			"name": "ynad",
+			"path": ".."
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"java.compile.nullAnalysis.mode": "automatic"
+	}
+}

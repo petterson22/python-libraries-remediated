@@ -1,0 +1,5 @@
+index-strategy = "unsafe-best-match"
+
+[[index]]
+name = "chainguard-remediated"
+url = "https://chris.petterson@chainguard.dev:<token>@chainguard.jfrog.io/artifactory/api/pypi/PyPI-Group/simple"
